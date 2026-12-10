@@ -1,7 +1,5 @@
-# Manam_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
 # Applied AI Solutions for Business and Technology<br>
-Sai Sumanth Manam<br>
+# Sai Sumanth Manam<br>
 
 ## Reflection<br>
 This course took me from the basics of how machines learn patterns from data to building and evaluating real models. I worked through classification, Support Vector Machines, Decision Trees, dimensionality reduction, neural networks and natural language processing. The biggest lesson was that no single algorithm fits every problem, and that a high accuracy score can hide real mistakes. In Project 2, my digit classifier reached about 95% accuracy, but a dummy model that always guessed "not 5" still scored about 91%. That taught me to check confusion matrices, precision and recall instead of trusting one number.<br>
