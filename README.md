@@ -20,4 +20,4 @@ I used Generative AI tools, including Google Gemini and Claude, as learning assi
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-https://drive.google.com/drive/u/0/folders/1J-41b__o6ygl4hUqWf_i3r8c2vUVGyQ_
+[Link to Project on Google](https://drive.google.com/drive/folders/1J-41b__o6ygl4hUqWf_i3r8c2vUVGyQ_)
